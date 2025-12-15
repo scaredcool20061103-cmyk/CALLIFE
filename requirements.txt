@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+lunar_python
+google-generativeai
+pydantic
